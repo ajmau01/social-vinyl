@@ -483,12 +483,76 @@
     footer a { color: var(--text-dim); text-decoration: none; }
     footer a:hover { color: var(--text); }
 
+    /* ── Phone mockups ── */
+    .screenshots-grid {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 32px;
+      margin-top: 56px;
+      flex-wrap: wrap;
+    }
+    .screenshot-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .phone-mockup {
+      width: 210px;
+      border-radius: 40px;
+      background: #0d0d14;
+      border: 2px solid rgba(255,255,255,0.1);
+      padding: 14px 10px 18px;
+      box-shadow:
+        0 0 0 1px rgba(255,255,255,0.04),
+        0 40px 80px rgba(0,0,0,0.6),
+        0 0 50px rgba(124,58,237,0.12);
+      position: relative;
+    }
+    .phone-pill {
+      width: 56px;
+      height: 6px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 3px;
+      margin: 0 auto 10px;
+    }
+    .phone-screen {
+      border-radius: 26px;
+      overflow: hidden;
+      width: 100%;
+      line-height: 0;
+    }
+    .phone-screen img {
+      width: 100%;
+      display: block;
+      border-radius: 26px;
+    }
+    .phone-home {
+      width: 72px;
+      height: 4px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 2px;
+      margin: 12px auto 0;
+    }
+    .screenshot-caption {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+      max-width: 180px;
+      line-height: 1.5;
+    }
+
     /* ── Responsive ── */
     @media (max-width: 640px) {
       .discogs-banner { flex-direction: column; text-align: center; padding: 32px 24px; }
       .discogs-banner::before { display: none; }
       .how-grid::before { display: none; }
       .hero { padding: 72px 0 60px; }
+      .phone-mockup { width: 160px; border-radius: 30px; }
+      .phone-screen { border-radius: 20px; }
+      .phone-screen img { border-radius: 20px; }
+      .screenshots-grid { gap: 20px; }
     }
   </style>
 </head>
@@ -618,6 +682,52 @@
         <h3>Browse &amp; Spin</h3>
         <p>Everyone browses the crate. Guests build the bin. You control the needle.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Screenshots -->
+<section class="section" style="padding-top: 0;">
+  <div class="container">
+    <div class="section-label">The App</div>
+    <h2 class="section-title">See it in action.</h2>
+    <p class="section-sub">Real screenshots from a live listening session on Android.</p>
+
+    <div class="screenshots-grid">
+
+      <div class="screenshot-wrap">
+        <div class="phone-mockup">
+          <div class="phone-pill"></div>
+          <div class="phone-screen">
+            <img src="screen-genre.jpeg" alt="Collection browsing by genre — Folk, Hip Hop, and more" loading="lazy" />
+          </div>
+          <div class="phone-home"></div>
+        </div>
+        <p class="screenshot-caption">Browse by genre, decade, or A–Z</p>
+      </div>
+
+      <div class="screenshot-wrap">
+        <div class="phone-mockup">
+          <div class="phone-pill"></div>
+          <div class="phone-screen">
+            <img src="screen-decade.jpeg" alt="Live session — decade view with guest picks in Now Playing" loading="lazy" />
+          </div>
+          <div class="phone-home"></div>
+        </div>
+        <p class="screenshot-caption">Live session — guest picks appearing in real time</p>
+      </div>
+
+      <div class="screenshot-wrap">
+        <div class="phone-mockup">
+          <div class="phone-pill"></div>
+          <div class="phone-screen">
+            <img src="screen-nowplaying.jpeg" alt="Now Playing — Pink Floyd with Up Next queue" loading="lazy" />
+          </div>
+          <div class="phone-home"></div>
+        </div>
+        <p class="screenshot-caption">Now playing &amp; up next — the party in your hand</p>
+      </div>
+
     </div>
   </div>
 </section>
